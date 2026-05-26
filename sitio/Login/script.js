@@ -26,7 +26,7 @@ btnSend.addEventListener("click", async () => {
 
         if (response.ok) {
             localStorage.setItem("token", data.token);
-            localStorage.setItem("user", JSON.stringify(data.user));
+            localStorage.setItem("user", data.user.username);
 
             window.location.href = "/sitio/Productos/";
         }

@@ -48,9 +48,9 @@ const isLoggedIn = (req, res, next) => {
 
 const isAdmin = (req, res, next) => {
     if(!req.userData.administrator){
-        return res.status(403).json({
-            message: "Admin only"
-        });
+      return res.status(403).json({
+        message: "Admin only"
+      });
     }
 
     next();
