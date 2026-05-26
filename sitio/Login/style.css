@@ -1,0 +1,10 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin: 1vw;
+}
+
+.inputs {
+    margin-bottom: 10px;
+}
